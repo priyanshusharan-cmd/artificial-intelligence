@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 ids_8_puzzle.py
+python3 1WA24CS223_Week2_IDS.py
 ```
 
 ## Output

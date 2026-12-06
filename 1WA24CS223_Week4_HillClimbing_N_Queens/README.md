@@ -13,7 +13,7 @@
 ## Run
 
 ```bash
-python3 hill_climbing_4_queens.py
+python3 1WA24CS223_Week4_HillClimbing_N_Queens.py
 ```
 
 ## Output

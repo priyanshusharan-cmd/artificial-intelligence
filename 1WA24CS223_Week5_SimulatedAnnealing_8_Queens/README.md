@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 simulated_annealing_8_queens.py
+python3 1WA24CS223_Week5_SimulatedAnnealing_8_Queens.py
 ```
 
 ## Output

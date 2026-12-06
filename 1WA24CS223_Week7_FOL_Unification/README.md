@@ -13,7 +13,7 @@
 ## Run
 
 ```bash
-python3 unification.py
+python3 1WA24CS223_Week7_FOL_Unification.py
 ```
 
 ## Output

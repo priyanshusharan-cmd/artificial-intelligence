@@ -35,21 +35,21 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 
 | Week | Program | Topic | Folder |
 |:-:|---|---|---|
-| [**Week 1**](intelligent-agents/tic-tac-toe) | [Tic-Tac-Toe game](intelligent-agents/tic-tac-toe) | Intelligent Agents | [`tic-tac-toe`](intelligent-agents/tic-tac-toe) |
-| [**Week 1**](intelligent-agents/vacuum-cleaner-agent) | [Vacuum cleaner agent (simple reflex + goal-based)](intelligent-agents/vacuum-cleaner-agent) | Intelligent Agents | [`vacuum-cleaner-agent`](intelligent-agents/vacuum-cleaner-agent) |
-| [**Week 2**](uninformed-search/8-puzzle-dfs) | [8-Puzzle using Depth First Search](uninformed-search/8-puzzle-dfs) | Uninformed Search | [`8-puzzle-dfs`](uninformed-search/8-puzzle-dfs) |
-| [**Week 2**](uninformed-search/8-puzzle-iterative-deepening) | [8-Puzzle using Iterative Deepening Search](uninformed-search/8-puzzle-iterative-deepening) | Uninformed Search | [`8-puzzle-iterative-deepening`](uninformed-search/8-puzzle-iterative-deepening) |
-| [**Week 3**](informed-search/a-star-8-puzzle/misplaced-tiles) | [A* search: misplaced tiles heuristic](informed-search/a-star-8-puzzle/misplaced-tiles) | Informed Search | [`misplaced-tiles`](informed-search/a-star-8-puzzle/misplaced-tiles) |
-| [**Week 3**](informed-search/a-star-8-puzzle/manhattan-distance) | [A* search: Manhattan distance heuristic](informed-search/a-star-8-puzzle/manhattan-distance) | Informed Search | [`manhattan-distance`](informed-search/a-star-8-puzzle/manhattan-distance) |
-| [**Week 4**](local-search/hill-climbing-4-queens) | [Hill Climbing for N-Queens (4-Queens)](local-search/hill-climbing-4-queens) | Local Search | [`hill-climbing-4-queens`](local-search/hill-climbing-4-queens) |
-| [**Week 5**](local-search/simulated-annealing-8-queens) | [Simulated Annealing for 8-Queens](local-search/simulated-annealing-8-queens) | Local Search | [`simulated-annealing-8-queens`](local-search/simulated-annealing-8-queens) |
-| [**Week 6**](propositional-logic/truth-table-entailment) | [Truth-table entailment in propositional logic](propositional-logic/truth-table-entailment) | Propositional Logic | [`truth-table-entailment`](propositional-logic/truth-table-entailment) |
-| [**Week 7**](first-order-logic/unification) | [Unification in first order logic](first-order-logic/unification) | First Order Logic | [`unification`](first-order-logic/unification) |
-| [**Week 8**](first-order-logic/forward-chaining) | [Forward chaining in first order logic](first-order-logic/forward-chaining) | First Order Logic | [`forward-chaining`](first-order-logic/forward-chaining) |
-| [**Week 9**](first-order-logic/resolution) | [Resolution in first order logic](first-order-logic/resolution) | First Order Logic | [`resolution`](first-order-logic/resolution) |
-| [**Week 10**](adversarial-search/alpha-beta-pruning) | [Alpha-Beta Pruning](adversarial-search/alpha-beta-pruning) | Adversarial Search | [`alpha-beta-pruning`](adversarial-search/alpha-beta-pruning) |
+| [**Week 1**](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) | [Tic-Tac-Toe game](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) | Intelligent Agents | [`1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe`](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) |
+| [**Week 1**](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) | [Vacuum cleaner agent (simple reflex + goal-based)](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) | Intelligent Agents | [`1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent`](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) |
+| [**Week 2**](1WA24CS223_Week2_DFS_IDS/dfs) | [8-Puzzle using Depth First Search](1WA24CS223_Week2_DFS_IDS/dfs) | Uninformed Search | [`1WA24CS223_Week2_DFS_IDS/dfs`](1WA24CS223_Week2_DFS_IDS/dfs) |
+| [**Week 2**](1WA24CS223_Week2_DFS_IDS/ids) | [8-Puzzle using Iterative Deepening Search](1WA24CS223_Week2_DFS_IDS/ids) | Uninformed Search | [`1WA24CS223_Week2_DFS_IDS/ids`](1WA24CS223_Week2_DFS_IDS/ids) |
+| [**Week 3**](1WA24CS223_Week3_AStar_MisplacedTiles) | [A* search: misplaced tiles heuristic](1WA24CS223_Week3_AStar_MisplacedTiles) | Informed Search | [`1WA24CS223_Week3_AStar_MisplacedTiles`](1WA24CS223_Week3_AStar_MisplacedTiles) |
+| [**Week 3**](1WA24CS223_Week3_AStar_ManhattanDistance) | [A* search: Manhattan distance heuristic](1WA24CS223_Week3_AStar_ManhattanDistance) | Informed Search | [`1WA24CS223_Week3_AStar_ManhattanDistance`](1WA24CS223_Week3_AStar_ManhattanDistance) |
+| [**Week 4**](1WA24CS223_Week4_HillClimbing_N_Queens) | [Hill Climbing for N-Queens (4-Queens)](1WA24CS223_Week4_HillClimbing_N_Queens) | Local Search | [`1WA24CS223_Week4_HillClimbing_N_Queens`](1WA24CS223_Week4_HillClimbing_N_Queens) |
+| [**Week 5**](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) | [Simulated Annealing for 8-Queens](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) | Local Search | [`1WA24CS223_Week5_SimulatedAnnealing_8_Queens`](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) |
+| [**Week 6**](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) | [Truth-table enumeration for propositional entailment](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) | Propositional Logic | [`1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration`](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) |
+| [**Week 7**](1WA24CS223_Week7_FOL_Unification) | [Unification in first order logic](1WA24CS223_Week7_FOL_Unification) | First Order Logic | [`1WA24CS223_Week7_FOL_Unification`](1WA24CS223_Week7_FOL_Unification) |
+| [**Week 8**](1WA24CS223_Week8_FOL_ForwardReasoning) | [Forward reasoning in first order logic](1WA24CS223_Week8_FOL_ForwardReasoning) | First Order Logic | [`1WA24CS223_Week8_FOL_ForwardReasoning`](1WA24CS223_Week8_FOL_ForwardReasoning) |
+| [**Week 9**](1WA24CS223_Week9_FOL_Resolution) | [Resolution in first order logic](1WA24CS223_Week9_FOL_Resolution) | First Order Logic | [`1WA24CS223_Week9_FOL_Resolution`](1WA24CS223_Week9_FOL_Resolution) |
+| [**Week 10**](1WA24CS223_Week10_AlphaBeta_Pruning) | [Alpha-Beta Pruning](1WA24CS223_Week10_AlphaBeta_Pruning) | Adversarial Search | [`1WA24CS223_Week10_AlphaBeta_Pruning`](1WA24CS223_Week10_AlphaBeta_Pruning) |
 
-> Weeks follow the lab schedule and the lab record index. Click any week, program or folder to open its code, README and output.
+> Folder and file names follow the lab submission format `USN_WeekN_Topic` given by the faculty (USN: 1WA24CS223). Click any week, program or folder to open its code, README and output.
 
 ---
 
@@ -59,55 +59,49 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 artificial-intelligence/
 ├── README.md
 ├── LICENSE
-├── intelligent-agents/
+├── 1WA24CS223_Week1_TicTac_Vaccum/
 │   ├── tic-tac-toe/
-│   │   ├── tic_tac_toe.py
+│   │   ├── 1WA24CS223_Week1_TicTac.py
 │   │   ├── output-1.png
 │   │   └── output-2.png
 │   └── vacuum-cleaner-agent/
-│       ├── vacuum_cleaner_agent.py
+│       ├── 1WA24CS223_Week1_Vaccum.py
 │       └── output.png
-├── uninformed-search/
-│   ├── 8-puzzle-dfs/
-│   │   ├── dfs_8_puzzle.py
+├── 1WA24CS223_Week2_DFS_IDS/
+│   ├── dfs/
+│   │   ├── 1WA24CS223_Week2_DFS.py
 │   │   └── output.png
-│   └── 8-puzzle-iterative-deepening/
-│       ├── ids_8_puzzle.py
+│   └── ids/
+│       ├── 1WA24CS223_Week2_IDS.py
 │       └── output.png
-├── informed-search/
-│   └── a-star-8-puzzle/
-│       ├── misplaced-tiles/
-│       │   ├── a_star_misplaced_tiles.py
-│       │   └── output.png
-│       └── manhattan-distance/
-│           ├── a_star_manhattan_distance.py
-│           └── output.png
-├── local-search/
-│   ├── hill-climbing-4-queens/
-│   │   ├── hill_climbing_4_queens.py
-│   │   └── output.png
-│   └── simulated-annealing-8-queens/
-│       ├── simulated_annealing_8_queens.py
-│       └── output.png
-├── propositional-logic/
-│   └── truth-table-entailment/
-│       ├── truth_table_entailment.py
-│       └── output.png
-├── first-order-logic/
-│   ├── unification/
-│   │   ├── unification.py
-│   │   ├── output-1.png
-│   │   └── output-2.png
-│   ├── forward-chaining/
-│   │   ├── forward_chaining.py
-│   │   └── output.png
-│   └── resolution/
-│       ├── resolution.py
-│       └── output.png
-└── adversarial-search/
-    └── alpha-beta-pruning/
-        ├── alpha_beta_pruning.py
-        └── output.png
+├── 1WA24CS223_Week3_AStar_MisplacedTiles/
+│   ├── 1WA24CS223_Week3_AStar_MisplacedTiles.py
+│   └── output.png
+├── 1WA24CS223_Week3_AStar_ManhattanDistance/
+│   ├── 1WA24CS223_Week3_AStar_ManhattanDistance.py
+│   └── output.png
+├── 1WA24CS223_Week4_HillClimbing_N_Queens/
+│   ├── 1WA24CS223_Week4_HillClimbing_N_Queens.py
+│   └── output.png
+├── 1WA24CS223_Week5_SimulatedAnnealing_8_Queens/
+│   ├── 1WA24CS223_Week5_SimulatedAnnealing_8_Queens.py
+│   └── output.png
+├── 1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration/
+│   ├── 1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration.py
+│   └── output.png
+├── 1WA24CS223_Week7_FOL_Unification/
+│   ├── 1WA24CS223_Week7_FOL_Unification.py
+│   ├── output-1.png
+│   └── output-2.png
+├── 1WA24CS223_Week8_FOL_ForwardReasoning/
+│   ├── 1WA24CS223_Week8_FOL_ForwardReasoning.py
+│   └── output.png
+├── 1WA24CS223_Week9_FOL_Resolution/
+│   ├── 1WA24CS223_Week9_FOL_Resolution.py
+│   └── output.png
+└── 1WA24CS223_Week10_AlphaBeta_Pruning/
+    ├── 1WA24CS223_Week10_AlphaBeta_Pruning.py
+    └── output.png
 ```
 
 Every program folder also contains a `README.md`.
@@ -123,8 +117,8 @@ git clone https://github.com/priyanshusharan-cmd/artificial-intelligence.git
 cd artificial-intelligence
 
 # run any program from its folder, for example:
-cd adversarial-search/alpha-beta-pruning
-python3 alpha_beta_pruning.py
+cd 1WA24CS223_Week10_AlphaBeta_Pruning
+python3 1WA24CS223_Week10_AlphaBeta_Pruning.py
 ```
 
 Programs that read input (tic-tac-toe, vacuum cleaner, 8-puzzle, unification, alpha-beta) prompt for it in the terminal. For the 8-puzzle, enter each row as space-separated numbers with `0` for the blank.
@@ -140,7 +134,7 @@ Programs that read input (tic-tac-toe, vacuum cleaner, 8-puzzle, unification, al
 | 2 | Informed search | A* (Misplaced Tiles, Manhattan Distance) |
 | 2 | Local search | Hill Climbing, Simulated Annealing |
 | 3 | Propositional logic | Truth-Table Enumeration (TT-ENTAILS) |
-| 4 | Inference in first order logic | Unification, Forward Chaining, Resolution |
+| 4 | Inference in first order logic | Unification, Forward Reasoning, Resolution |
 | 4 | Adversarial search | Alpha-Beta Pruning |
 
 ---

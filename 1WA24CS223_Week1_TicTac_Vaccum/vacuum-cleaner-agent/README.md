@@ -10,7 +10,7 @@
 ## Run
 
 ```bash
-python3 vacuum_cleaner_agent.py
+python3 1WA24CS223_Week1_Vaccum.py
 ```
 
 ## Output

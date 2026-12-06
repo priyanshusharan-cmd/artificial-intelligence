@@ -13,7 +13,7 @@
 ## Run
 
 ```bash
-python3 resolution.py
+python3 1WA24CS223_Week9_FOL_Resolution.py
 ```
 
 ## Output

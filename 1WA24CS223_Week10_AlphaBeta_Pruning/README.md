@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 alpha_beta_pruning.py
+python3 1WA24CS223_Week10_AlphaBeta_Pruning.py
 ```
 
 ## Output
