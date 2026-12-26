@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week8_FOL_ForwardReasoning.py
+python3 forward-reasoning.py
 ```
 
 ## Output

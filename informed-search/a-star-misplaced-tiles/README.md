@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week3_AStar_MisplacedTiles.py
+python3 a-star-misplaced-tiles.py
 ```
 
 ## Output

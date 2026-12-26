@@ -11,7 +11,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week3_AStar_ManhattanDistance.py
+python3 a-star-manhattan-distance.py
 ```
 
 ## Output

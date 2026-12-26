@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week1_TicTac.py
+python3 tic-tac-toe.py
 ```
 
 ## Output

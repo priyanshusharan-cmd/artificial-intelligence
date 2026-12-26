@@ -13,7 +13,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week2_DFS.py
+python3 depth-first-search.py
 ```
 
 ## Output

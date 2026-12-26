@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration.py
+python3 truth-table-enumeration.py
 ```
 
 ## Output

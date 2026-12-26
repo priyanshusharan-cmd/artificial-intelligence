@@ -12,7 +12,7 @@
 ## Run
 
 ```bash
-python3 1WA24CS223_Week2_IDS.py
+python3 iterative-deepening-search.py
 ```
 
 ## Output

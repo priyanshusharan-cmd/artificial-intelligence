@@ -33,23 +33,23 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 
 ## 📚 Programs
 
-| Week | Program | Topic | Folder |
-|:-:|---|---|---|
-| [**Week 1**](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) | [Tic-Tac-Toe game](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) | Intelligent Agents | [`1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe`](1WA24CS223_Week1_TicTac_Vaccum/tic-tac-toe) |
-| [**Week 1**](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) | [Vacuum cleaner agent (simple reflex + goal-based)](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) | Intelligent Agents | [`1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent`](1WA24CS223_Week1_TicTac_Vaccum/vacuum-cleaner-agent) |
-| [**Week 2**](1WA24CS223_Week2_DFS_IDS/dfs) | [8-Puzzle using Depth First Search](1WA24CS223_Week2_DFS_IDS/dfs) | Uninformed Search | [`1WA24CS223_Week2_DFS_IDS/dfs`](1WA24CS223_Week2_DFS_IDS/dfs) |
-| [**Week 2**](1WA24CS223_Week2_DFS_IDS/ids) | [8-Puzzle using Iterative Deepening Search](1WA24CS223_Week2_DFS_IDS/ids) | Uninformed Search | [`1WA24CS223_Week2_DFS_IDS/ids`](1WA24CS223_Week2_DFS_IDS/ids) |
-| [**Week 3**](1WA24CS223_Week3_AStar_MisplacedTiles) | [A* search: misplaced tiles heuristic](1WA24CS223_Week3_AStar_MisplacedTiles) | Informed Search | [`1WA24CS223_Week3_AStar_MisplacedTiles`](1WA24CS223_Week3_AStar_MisplacedTiles) |
-| [**Week 3**](1WA24CS223_Week3_AStar_ManhattanDistance) | [A* search: Manhattan distance heuristic](1WA24CS223_Week3_AStar_ManhattanDistance) | Informed Search | [`1WA24CS223_Week3_AStar_ManhattanDistance`](1WA24CS223_Week3_AStar_ManhattanDistance) |
-| [**Week 4**](1WA24CS223_Week4_HillClimbing_N_Queens) | [Hill Climbing for N-Queens (4-Queens)](1WA24CS223_Week4_HillClimbing_N_Queens) | Local Search | [`1WA24CS223_Week4_HillClimbing_N_Queens`](1WA24CS223_Week4_HillClimbing_N_Queens) |
-| [**Week 5**](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) | [Simulated Annealing for 8-Queens](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) | Local Search | [`1WA24CS223_Week5_SimulatedAnnealing_8_Queens`](1WA24CS223_Week5_SimulatedAnnealing_8_Queens) |
-| [**Week 6**](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) | [Truth-table enumeration for propositional entailment](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) | Propositional Logic | [`1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration`](1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration) |
-| [**Week 7**](1WA24CS223_Week7_FOL_Unification) | [Unification in first order logic](1WA24CS223_Week7_FOL_Unification) | First Order Logic | [`1WA24CS223_Week7_FOL_Unification`](1WA24CS223_Week7_FOL_Unification) |
-| [**Week 8**](1WA24CS223_Week8_FOL_ForwardReasoning) | [Forward reasoning in first order logic](1WA24CS223_Week8_FOL_ForwardReasoning) | First Order Logic | [`1WA24CS223_Week8_FOL_ForwardReasoning`](1WA24CS223_Week8_FOL_ForwardReasoning) |
-| [**Week 9**](1WA24CS223_Week9_FOL_Resolution) | [Resolution in first order logic](1WA24CS223_Week9_FOL_Resolution) | First Order Logic | [`1WA24CS223_Week9_FOL_Resolution`](1WA24CS223_Week9_FOL_Resolution) |
-| [**Week 10**](1WA24CS223_Week10_AlphaBeta_Pruning) | [Alpha-Beta Pruning](1WA24CS223_Week10_AlphaBeta_Pruning) | Adversarial Search | [`1WA24CS223_Week10_AlphaBeta_Pruning`](1WA24CS223_Week10_AlphaBeta_Pruning) |
+| Topic | Program | Lab week |
+|---|---|:-:|
+| [Intelligent agents](intelligent-agents) | [Tic-Tac-Toe game](intelligent-agents/tic-tac-toe) | 1 |
+| [Intelligent agents](intelligent-agents) | [Vacuum cleaner agent (simple reflex + goal-based)](intelligent-agents/vacuum-cleaner-agent) | 1 |
+| [Uninformed search](uninformed-search) | [8-Puzzle using Depth First Search](uninformed-search/depth-first-search) | 2 |
+| [Uninformed search](uninformed-search) | [8-Puzzle using Iterative Deepening Search](uninformed-search/iterative-deepening-search) | 2 |
+| [Informed search](informed-search) | [A* search: misplaced tiles heuristic](informed-search/a-star-misplaced-tiles) | 3 |
+| [Informed search](informed-search) | [A* search: Manhattan distance heuristic](informed-search/a-star-manhattan-distance) | 3 |
+| [Local search](local-search) | [Hill Climbing for N-Queens (4-Queens)](local-search/hill-climbing) | 4 |
+| [Local search](local-search) | [Simulated Annealing for 8-Queens](local-search/simulated-annealing) | 5 |
+| [Propositional logic](propositional-logic) | [Truth-table enumeration for propositional entailment](propositional-logic/truth-table-enumeration) | 6 |
+| [First order logic](first-order-logic) | [Unification in first order logic](first-order-logic/unification) | 7 |
+| [First order logic](first-order-logic) | [Forward reasoning in first order logic](first-order-logic/forward-reasoning) | 8 |
+| [First order logic](first-order-logic) | [Resolution in first order logic](first-order-logic/resolution) | 9 |
+| [Adversarial search](adversarial-search) | [Alpha-Beta Pruning](adversarial-search/alpha-beta-pruning) | 10 |
 
-> Folder and file names follow the lab submission format `USN_WeekN_Topic` given by the faculty (USN: 1WA24CS223). Click any week, program or folder to open its code, README and output.
+> Folders are grouped by topic. Click any topic or program to open its code, README and output.
 
 ---
 
@@ -59,49 +59,55 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 artificial-intelligence/
 ├── README.md
 ├── LICENSE
-├── 1WA24CS223_Week1_TicTac_Vaccum/
+├── Record.pdf
+├── intelligent-agents/
 │   ├── tic-tac-toe/
-│   │   ├── 1WA24CS223_Week1_TicTac.py
 │   │   ├── output-1.png
-│   │   └── output-2.png
+│   │   ├── output-2.png
+│   │   └── tic-tac-toe.py
 │   └── vacuum-cleaner-agent/
-│       ├── 1WA24CS223_Week1_Vaccum.py
-│       └── output.png
-├── 1WA24CS223_Week2_DFS_IDS/
-│   ├── dfs/
-│   │   ├── 1WA24CS223_Week2_DFS.py
+│       ├── output.png
+│       └── vacuum-cleaner-agent.py
+├── uninformed-search/
+│   ├── depth-first-search/
+│   │   ├── depth-first-search.py
 │   │   └── output.png
-│   └── ids/
-│       ├── 1WA24CS223_Week2_IDS.py
+│   └── iterative-deepening-search/
+│       ├── iterative-deepening-search.py
 │       └── output.png
-├── 1WA24CS223_Week3_AStar_MisplacedTiles/
-│   ├── 1WA24CS223_Week3_AStar_MisplacedTiles.py
-│   └── output.png
-├── 1WA24CS223_Week3_AStar_ManhattanDistance/
-│   ├── 1WA24CS223_Week3_AStar_ManhattanDistance.py
-│   └── output.png
-├── 1WA24CS223_Week4_HillClimbing_N_Queens/
-│   ├── 1WA24CS223_Week4_HillClimbing_N_Queens.py
-│   └── output.png
-├── 1WA24CS223_Week5_SimulatedAnnealing_8_Queens/
-│   ├── 1WA24CS223_Week5_SimulatedAnnealing_8_Queens.py
-│   └── output.png
-├── 1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration/
-│   ├── 1WA24CS223_Week6_PropositionalLogic_TruthTableEnumeration.py
-│   └── output.png
-├── 1WA24CS223_Week7_FOL_Unification/
-│   ├── 1WA24CS223_Week7_FOL_Unification.py
-│   ├── output-1.png
-│   └── output-2.png
-├── 1WA24CS223_Week8_FOL_ForwardReasoning/
-│   ├── 1WA24CS223_Week8_FOL_ForwardReasoning.py
-│   └── output.png
-├── 1WA24CS223_Week9_FOL_Resolution/
-│   ├── 1WA24CS223_Week9_FOL_Resolution.py
-│   └── output.png
-└── 1WA24CS223_Week10_AlphaBeta_Pruning/
-    ├── 1WA24CS223_Week10_AlphaBeta_Pruning.py
-    └── output.png
+├── informed-search/
+│   ├── a-star-misplaced-tiles/
+│   │   ├── a-star-misplaced-tiles.py
+│   │   └── output.png
+│   └── a-star-manhattan-distance/
+│       ├── a-star-manhattan-distance.py
+│       └── output.png
+├── local-search/
+│   ├── hill-climbing/
+│   │   ├── hill-climbing.py
+│   │   └── output.png
+│   └── simulated-annealing/
+│       ├── output.png
+│       └── simulated-annealing.py
+├── propositional-logic/
+│   └── truth-table-enumeration/
+│       ├── output.png
+│       └── truth-table-enumeration.py
+├── first-order-logic/
+│   ├── unification/
+│   │   ├── output-1.png
+│   │   ├── output-2.png
+│   │   └── unification.py
+│   ├── forward-reasoning/
+│   │   ├── forward-reasoning.py
+│   │   └── output.png
+│   └── resolution/
+│       ├── output.png
+│       └── resolution.py
+└── adversarial-search/
+    └── alpha-beta-pruning/
+        ├── alpha-beta-pruning.py
+        └── output.png
 ```
 
 Every program folder also contains a `README.md`.
@@ -117,8 +123,8 @@ git clone https://github.com/priyanshusharan-cmd/artificial-intelligence.git
 cd artificial-intelligence
 
 # run any program from its folder, for example:
-cd 1WA24CS223_Week10_AlphaBeta_Pruning
-python3 1WA24CS223_Week10_AlphaBeta_Pruning.py
+cd adversarial-search/alpha-beta-pruning
+python3 alpha-beta-pruning.py
 ```
 
 Programs that read input (tic-tac-toe, vacuum cleaner, 8-puzzle, unification, alpha-beta) prompt for it in the terminal. For the 8-puzzle, enter each row as space-separated numbers with `0` for the blank.
