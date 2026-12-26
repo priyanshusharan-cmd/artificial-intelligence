@@ -19,6 +19,10 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 
 ---
 
+📄 **[View the complete Lab Record (PDF)](record.pdf)**
+
+---
+
 ## 👨‍🎓 Student & Course Information
 
 | Student | Details | Course | Details |
@@ -63,7 +67,7 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 artificial-intelligence/
 ├── README.md
 ├── LICENSE
-├── Record.pdf
+├── record.pdf
 ├── intelligent-agents/
 │   ├── tic-tac-toe/
 │   │   ├── output-1.png
