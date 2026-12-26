@@ -33,6 +33,8 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 
 ## 📚 Programs
 
+<div align="center">
+
 | Topic | Program | Lab week |
 |---|---|:-:|
 | [Intelligent agents](intelligent-agents) | [Tic-Tac-Toe game](intelligent-agents/tic-tac-toe) | 1 |
@@ -48,6 +50,8 @@ Python implementations of the **Artificial Intelligence laboratory programs**, c
 | [First order logic](first-order-logic) | [Forward reasoning in first order logic](first-order-logic/forward-reasoning) | 8 |
 | [First order logic](first-order-logic) | [Resolution in first order logic](first-order-logic/resolution) | 9 |
 | [Adversarial search](adversarial-search) | [Alpha-Beta Pruning](adversarial-search/alpha-beta-pruning) | 10 |
+
+</div>
 
 > Folders are grouped by topic. Click any topic or program to open its code, README and output.
 
